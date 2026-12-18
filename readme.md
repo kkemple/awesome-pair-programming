@@ -37,6 +37,7 @@
 
 ### IntelliJ Plugins
 - [Floobits IntelliJ](https://github.com/Floobits/floobits-intellij) - Remote, cross-IDE pair programming, powered by Floobits.
+- [Pair With Me](https://pairwithme.dev/) - Live pair programming across IntelliJ-platform IDEs and VS Code (and forks). Edit the same project together, each in your own editor. Shared terminals, end-to-end encrypted.
 
 ### Sublime Text Plugins
 - [Remote Sublime](http://teamremote.github.io/remote-sublime/) - Remote Collab is an open-source SublimeText plugin for remote pair programming, allowing multiple developers to work together on the same project in real-time.
@@ -52,6 +53,7 @@
 
 - [Visual Studio Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) - enables you to collaboratively edit and debug with others in real time, regardless what programming languages you're using or app types you're building. It allows you to instantly (and securely) share your current project, and then as needed, share debugging sessions, terminal instances, localhost web apps, voice calls, and more!
 - [Visual Studio Live Share Audio](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare-audio) -  enhances the existing Visual Studio Live Share experience, by enabling you to quickly spin up an audio call directly from within Visual Studio Code, without needing to use a separate tool or service.
+- [Pair With Me](https://pairwithme.dev/) - Live pair programming across VS Code (and forks) and IntelliJ-platform IDEs. Edit the same project together, each in your own editor. Shared terminals, end-to-end encrypted.
 
 ## Apps
 
